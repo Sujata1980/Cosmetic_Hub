@@ -1,0 +1,42 @@
+.navbar{
+    display:flex;
+    justify-content: space-around;
+    background:#9E1C60;
+    color:white;
+    font-size: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    margin:0;    
+}
+
+nav ul {
+    display:flex;
+    gap:20px;
+    list-style: none;
+    
+}
+
+.nav-link{
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease; /* smooth color change on hover */;
+}
+
+.nav-link:hover{
+    color:#FF9D3D;
+}
+
+/* 👇 This will automatically apply when the route is active */
+.nav-link.active{
+    color:#FF9D3D;
+}
+
+
+.cart-count{
+ position:absolute;
+ margin-top: 10px;
+ margin-right:20px;
+ color:white;
+}

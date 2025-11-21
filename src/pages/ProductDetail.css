@@ -1,0 +1,19 @@
+.product-container{
+    display:flex;
+    justify-content: center;
+    margin:40px;
+}
+.product-detail{
+    margin:30px;
+}
+
+.btn{
+    display:flex;
+    gap:10px;
+    background-color: #c83349;
+    color:white;
+    border: none;
+    padding:15px 50px;
+    font-size: 18px;
+    border-radius: 5px;
+}

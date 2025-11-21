@@ -1,0 +1,176 @@
+.cart-container {
+  display:flex;
+  /* gap:100px; */
+  justify-content: space-around;
+  
+  padding: 20px;
+  max-width: 1200px;
+  min-height: 88vh;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.cart-container h2{    
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cart-items-details{
+  flex:2;
+}
+
+.cart-item {
+  display: flex;
+  align-items: flex-start;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background-color: #fff;
+  gap: 15px;
+  position: relative;
+}
+
+.image-cart-container {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.item-info {
+  display:flex;
+  flex-direction: column;
+  gap:1rem;
+  flex: 1;  
+}
+
+.remove-icon {
+  position: relative;
+  top: -10px;
+  right:-10px;  
+  color: red;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+/* Quantity Controls Container */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  margin-top: 5rem;
+}
+
+/* Quantity Button (+ / -) */
+.quantity-controls button {
+  background-color: #ff3f6c; /* Myntra pink-ish color */
+  color: #fff;
+  border: none;
+  width: 28px;
+  height: 28px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quantity-controls button:hover {
+  background-color: #e5325e; /* Slightly darker on hover */
+}
+
+.quantity-controls button:disabled {
+  opacity: 0.5;              /* makes it look faded */
+  cursor: not-allowed;        /* changes cursor to show it’s inactive */
+  background-color: #ccc;     /* optional: greyed-out background */
+  color: #666;                /* optional: darker text color */
+
+} 
+
+/* Quantity Number */
+.quantity-controls span {
+  width: 30px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 16px;
+  margin: 0 6px;
+}
+
+
+
+/* ---------- Summary Card ---------- */
+.cart-summary {
+  flex: 0.8;
+  
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  align-self: flex-start;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 100px;
+}
+
+.cart-summary h3 {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #ff3f6c; /* Myntra-style pink underline */
+}
+
+
+.place-order-btn {
+  background-color: #ff6f61;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.place-order-btn:hover {
+  background-color: #e85c50;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.order-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent backdrop */
+  z-index: 1000;
+}
+
+
+.order-success {
+  background-color: #ff3f6c;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
