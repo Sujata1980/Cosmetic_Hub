@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Cosmetic_Hub/static/css/main.02bfc11f.css",
+    "main.js": "/Cosmetic_Hub/static/js/main.8f48f22d.js",
+    "static/js/453.d4a0b7ce.chunk.js": "/Cosmetic_Hub/static/js/453.d4a0b7ce.chunk.js",
+    "static/media/bannerImg.webp": "/Cosmetic_Hub/static/media/bannerImg.7004572c9ea74ed49c88.webp",
+    "static/media/logo.svg": "/Cosmetic_Hub/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Cosmetic_Hub/index.html",
+    "main.02bfc11f.css.map": "/Cosmetic_Hub/static/css/main.02bfc11f.css.map",
+    "main.8f48f22d.js.map": "/Cosmetic_Hub/static/js/main.8f48f22d.js.map",
+    "453.d4a0b7ce.chunk.js.map": "/Cosmetic_Hub/static/js/453.d4a0b7ce.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.02bfc11f.css",
+    "static/js/main.8f48f22d.js"
+  ]
+}
